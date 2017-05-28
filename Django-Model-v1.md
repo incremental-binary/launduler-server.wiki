@@ -44,4 +44,4 @@ alternativeService
   - price
   
 
-아직 필드는 정해지지 않음.
+아직 메소드는 정해지지 않음.
