@@ -15,32 +15,36 @@ machineUser
   - name
   - location
 
-machine
-  - MachineSerialNum
+Machine
+  - id
+  - serialNum
   - location
   - inUse
-  - isFailure
+  - isBroken
   
 reservation
   - MachineSerialNum
   - date
   - userID
   
-failure
-  - failureID
-  - MachineSerialNum
+Failure
+  - id
+  - machine
+  - type
   - comment
-  - reporter
+  - reporterId
   - isFixed
   
-userguide
-  - title
-  - contents
+Userguide
+  - id
+  - guideName
+  - content
   
-alternativeService
-  - ServiceName
+Alternative
+  - id
+  - serviceName
   - location
-  - phone
+  - phoneNum
   - price
   
 
