@@ -15,6 +15,7 @@ Place
   
 MachineUser
   - id
+  - userId
   - email <-> Reservation.userId, Failure.reporterId
   - password
   - name
