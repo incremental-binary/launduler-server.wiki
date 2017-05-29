@@ -1,10 +1,9 @@
-[Note] 일부 Field의 이름이 변경되었음 확인 바람.
-[Note2] MachineUser와 Failure도 연결되어야 함
-[Note3] 각 model의 <id> field는 default로 생성되며 unique한 값을 가짐
+* [Note] 일부 Field의 이름이 변경되었음 확인 바람.
+* [Note2] MachineUser와 Failure도 연결되어야 함
+* [Note3] 각 model의 <id> field는 default로 생성되며 unique한 값을 가짐
+* 별표 표시는 primary key를 의미
 
 ![](https://github.com/logonluv/DataStructure/blob/master/DjangoModelv1.PNG)
-
-* 표시는 Primary Key를 의미
 
 
 모델과 그에 해당하는 필드는 아래와 같음.
@@ -36,7 +35,7 @@ Reservation
   
 Failure
   - id
-  - machine
+  - machine <-> Machine.serialNum
   - type
   - comment
   - reporterId <-> MachineUser.email
