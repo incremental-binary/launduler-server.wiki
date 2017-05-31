@@ -15,8 +15,8 @@ Place
   
 MachineUser
   - id
-  - userId
-  - email <-> Reservation.userId, Failure.reporterId
+  - userId <-> Reservation.userId, Failure.reporterId
+  - email
   - password
   - name
   - (location) <-> Place.location
