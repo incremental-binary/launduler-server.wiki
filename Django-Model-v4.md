@@ -14,12 +14,9 @@ Place
   - operationTime
   
 MachineUser
-  - id
-  - userId <-> Reservation.userId, Failure.reporterId
-  - email
+  - username <-> Reservation.userId, Failure.reporterId
+  - email address
   - password
-  - name
-  - (location) <-> Place.location
 
 Machine
   - id
