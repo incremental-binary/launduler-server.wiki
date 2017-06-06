@@ -27,7 +27,7 @@ http://143.248.48.156:5500/
 
   /machine/?serialNum=12345678
 
-  /machine/?location=Sejong-7-2F 
+  `/machine/?location=42` (세탁방의 ID)
 
   /machine/?inUse=True
 
