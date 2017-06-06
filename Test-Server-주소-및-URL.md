@@ -29,7 +29,7 @@ http://143.248.48.156:5500/
 로그인
 /rest-auth/login/
 
-로그아웃
+로그아웃 (POST)
 rest-auth/logout/
 
 패스워드변경
